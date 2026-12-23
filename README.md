@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/Sidsolegend/riscv-cpu/actions/workflows/ci.yml/badge.svg)](https://github.com/Sidsolegend/riscv-cpu/actions/workflows/ci.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+**[Step through it in 3D in your browser](https://sidbansal.me/projects/riscv-sim.html)**
+
 A working **32-bit RISC-V (RV32IM) processor**, written in Verilog, verified
 in simulation and running on a real FPGA — with memory-mapped I/O, machine-mode traps and interrupts, its
 own assembler, a C toolchain path, and a synthesizable **FPGA system-on-chip**
